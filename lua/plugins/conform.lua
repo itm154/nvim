@@ -57,6 +57,7 @@ return {
 			astro = { "prettier", "prettierd", stop_after_first = true },
 			css = prettier,
 			html = prettier,
+			php = { "php_cs_fixer", "rustywind" },
 
 			-- Key-Value Languages
 			json = { "jq" },
